@@ -46,6 +46,7 @@ Welcome to contribute to this repo, if you are interested in AI4SE! Feel free to
 ## AI4SE Repos
 0. [AI-SE: Repos for the NcState AI 4 SE research group](https://github.com/ai-se)
 1. [AI-4-SE: Artificial Intelligence meets Software Engineering at Leipzig University.](https://github.com/AI-4-SE)
+2. [Awesome AI4SE Courses: University and online courses that teach AI, LLMs and coding agents for software engineering](https://github.com/nashid/awesome-ai4se-courses)
 
 ## AI4SE Introduction Videos
 0. [Toutube: Artificial Intelligence for Software Engineering - Interview with Prof. Dr. Döllner from HPI Potsdam](https://www.youtube.com/watch?v=gRLJapTvj24&ab_channel=Seerene)
